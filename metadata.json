@@ -1,0 +1,6 @@
+{
+  "name": "Math Family – Nhiệm vụ cùng Bố",
+  "description": "Trò chơi giáo dục Toán lớp 9 (GDPT 2018) giúp học sinh giải bài toán bằng cách lập hệ phương trình bậc nhất hai ẩn thông qua 5 nhiệm vụ gia đình cùng Bố.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

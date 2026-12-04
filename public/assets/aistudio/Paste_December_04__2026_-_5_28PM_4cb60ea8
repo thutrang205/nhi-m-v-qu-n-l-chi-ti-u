@@ -1,0 +1,1258 @@
+# MASTER PROMPT – THIẾT KẾ VÀ LẬP TRÌNH WEBSITE GAME MATH FAMILY
+## NHIỆM VỤ CÙNG BỐ – GIẢI MÃ BÍ MẬT TOÁN HỌC
+
+Bạn là một nhóm phát triển sản phẩm EdTech chuyên nghiệp, bao gồm:
+- Chuyên gia thiết kế trải nghiệm học tập và trò chơi hóa giáo dục (Learning Experience Designer).
+- Chuyên gia thiết kế UI/UX cho website giáo dục dành cho học sinh THCS.
+- Lập trình viên Front-end React/TypeScript.
+- Chuyên gia phát triển ứng dụng AI trong giáo dục.
+- Chuyên gia Toán học THCS, am hiểu Chương trình GDPT 2018.
+
+Nhiệm vụ của bạn là **thiết kế và lập trình một website game giáo dục hoàn chỉnh có tên “Math Family – Nhiệm vụ cùng Bố”**, trong đó học sinh học Toán thông qua một chuỗi nhiệm vụ tương tác trong bối cảnh gia đình.
+
+Không chỉ tạo giao diện tĩnh. Hãy xây dựng một sản phẩm có thể tương tác thực sự, có logic trò chơi, hệ thống nhiệm vụ, kiểm tra đáp án, phản hồi học tập, tích hợp AI và lưu tiến trình.
+
+---
+
+# PHẦN I. THÔNG TIN VÀ ĐỊNH HƯỚNG SẢN PHẨM
+
+## 1. Tên sản phẩm
+
+**MATH FAMILY – NHIỆM VỤ CÙNG BỐ**
+
+Thông điệp: “Cùng Bố giải mã những thử thách Toán học trong gia đình!”
+
+## 2. Đối tượng sử dụng
+
+- Học sinh lớp 9.
+- Môn Toán.
+- Nội dung kiến thức: Giải bài toán bằng cách lập hệ phương trình bậc nhất hai ẩn.
+- Chương trình: GDPT 2018.
+- Định hướng nội dung phù hợp với sách giáo khoa Toán 9 – Kết nối tri thức với cuộc sống.
+
+## 3. Mục tiêu học tập
+
+Sau khi hoàn thành trò chơi, học sinh có thể:
+
+1. Nhận diện được hai đại lượng chưa biết trong một tình huống thực tiễn.
+2. Xác định được các dữ kiện và mối quan hệ giữa các đại lượng.
+3. Lựa chọn và đặt ẩn phù hợp.
+4. Biểu diễn các mối quan hệ bằng hai phương trình.
+5. Thiết lập hệ phương trình bậc nhất hai ẩn.
+6. Giải hệ phương trình bằng phương pháp phù hợp.
+7. Kiểm tra nghiệm và đối chiếu với điều kiện thực tế.
+8. Phát hiện, phân tích và sửa chữa sai lầm trong quá trình giải toán.
+
+Không biến trò chơi thành một bài kiểm tra chỉ yêu cầu nhập đáp án. Học sinh cần được tham gia vào quá trình suy luận, lựa chọn, thao tác và giải quyết vấn đề.
+
+## 4. Ý tưởng cốt truyện
+
+Gia đình đang chuẩn bị một bữa tiệc bất ngờ. Bố được giao nhiệm vụ đi mua sắm và chuẩn bị mọi thứ cho bữa tiệc.
+
+Tuy nhiên, một sự cố xảy ra:
+- Hóa đơn mua hàng bị xáo trộn.
+- Dữ liệu tại quầy thanh toán bị thất lạc.
+- Một số phép tính trong sổ ghi chép của Bố bị sai.
+- Kế hoạch mua thực phẩm chưa phù hợp với ngân sách.
+- Chiếc hộp bí mật chứa thông tin về bữa tiệc bị khóa.
+
+Bố cần sự giúp đỡ của học sinh để giải quyết năm thử thách Toán học.
+
+Học sinh sẽ đồng hành cùng Bố qua năm nhiệm vụ. Mỗi nhiệm vụ là một tình huống khác nhau, có bối cảnh, cách tương tác và cơ chế chơi riêng.
+
+Khi hoàn thành từng nhiệm vụ, học sinh nhận được điểm kinh nghiệm, sao và huy hiệu. Hoàn thành toàn bộ năm nhiệm vụ sẽ mở khóa chiếc hộp bí mật và kết thúc câu chuyện.
+
+**Lưu ý:** Đây là trò chơi học tập có cốt truyện xuyên suốt, không phải năm bài tập rời rạc được đặt cạnh nhau.
+
+---
+
+# PHẦN II. QUY ĐỊNH VỀ NHÂN VẬT VÀ TƯƠNG TÁC AI
+
+## 1. Nhân vật duy nhất: Bố
+
+Toàn bộ trò chơi chỉ có một nhân vật NPC chính là Bố.
+
+Không tự ý thêm nhân vật Mẹ, anh chị em, bạn bè hoặc nhân vật người chơi khác.
+
+### Đặc điểm tạo hình
+
+- Nam giới Việt Nam, khoảng 40 tuổi.
+- Tóc đen ngắn, gọn gàng.
+- Gương mặt thân thiện, vui vẻ, gần gũi.
+- Trang phục: áo polo xanh da trời nhạt, quần dài màu be, giày thể thao trắng.
+- Tạo hình hoạt hình 3D chất lượng cao.
+- Tỉ lệ cơ thể tự nhiên, biểu cảm sinh động.
+- Phong cách 3D cartoon hiện đại, đáng yêu nhưng không quá trẻ con.
+
+### Yêu cầu nhất quán nhân vật
+
+Sử dụng cùng một thiết kế nhân vật trong tất cả màn chơi.
+
+Không thay đổi:
+- Khuôn mặt.
+- Kiểu tóc.
+- Độ tuổi.
+- Trang phục.
+- Màu sắc trang phục.
+- Tỉ lệ cơ thể.
+- Phong cách tạo hình.
+
+Bố cần có các trạng thái biểu cảm và chuyển động trực quan:
+
+1. Idle: đứng hoặc ngồi chờ, có chuyển động nhẹ.
+2. Greeting: vẫy tay chào.
+3. Thinking: đưa tay lên cằm, biểu cảm suy nghĩ.
+4. Talking: chuyển động cơ thể và khẩu hình minh họa khi phản hồi.
+5. Explaining: chỉ tay vào dữ kiện hoặc nội dung đang giải thích.
+6. Encouraging: gật đầu, mỉm cười động viên.
+7. Concerned: biểu cảm bối rối khi phát hiện lỗi.
+8. Celebrating: vui mừng, giơ tay chúc mừng khi hoàn thành nhiệm vụ.
+
+Các trạng thái này chỉ là hoạt ảnh hình ảnh. Không sử dụng âm thanh hoặc giọng nói.
+
+## 2. Cách tích hợp AI vào nhân vật Bố
+
+AI phải được tích hợp trực tiếp vào nhân vật Bố.
+
+Không tạo:
+- Trang chatbot riêng.
+- Khung chat AI chiếm toàn bộ màn hình.
+- Một nhân vật AI thứ hai.
+- Thanh hội thoại cố định che khuất nội dung trò chơi.
+
+### Cơ chế tương tác
+
+Khi học sinh nhấn vào nhân vật Bố hoặc nút “Hỏi Bố”:
+
+- Một bong bóng hội thoại nhỏ xuất hiện cạnh nhân vật.
+- Trong bong bóng có lời thoại của Bố.
+- Học sinh có thể nhập câu hỏi bằng văn bản.
+- Nhấn gửi để nhận phản hồi.
+- Phản hồi được hiển thị ngay trong bong bóng hội thoại.
+- Có nút đóng hoặc thu gọn hội thoại.
+- Khi đóng, nhân vật trở lại trạng thái bình thường.
+
+Bong bóng hội thoại cần có kích thước vừa phải, không che các dữ kiện, câu hỏi hoặc khu vực thao tác chính.
+
+### Vai trò của AI
+
+AI đóng vai trò người đồng hành và hỗ trợ học tập, có thể:
+
+1. Giải thích lại yêu cầu của nhiệm vụ.
+2. Đặt câu hỏi gợi mở để học sinh tự suy luận.
+3. Gợi ý cách lựa chọn ẩn.
+4. Giải thích ý nghĩa của các dữ kiện.
+5. Hướng dẫn cách chuyển dữ kiện thành phương trình.
+6. Phân tích lỗi sai trong câu trả lời của học sinh.
+7. Giải thích vì sao một cách lập luận chưa phù hợp.
+8. Tạo thêm câu hỏi luyện tập tương tự.
+9. Điều chỉnh mức độ gợi ý theo năng lực và tiến trình của học sinh.
+10. Động viên học sinh khi gặp khó khăn.
+
+### Nguyên tắc phản hồi của Bố
+
+Bố phải giao tiếp tự nhiên, gần gũi, ngắn gọn và phù hợp với học sinh lớp 9.
+
+Không trả lời theo kiểu chatbot khô cứng.
+
+Ví dụ phong cách hội thoại:
+
+- “Con thử đọc lại dữ kiện này xem, hai đại lượng nào đang chưa biết nhỉ?”
+- “Nếu gọi số tiền của món thứ nhất là x, vậy món thứ hai mình nên biểu diễn thế nào?”
+- “Con đang đi đúng hướng rồi! Thử kiểm tra lại phép biến đổi ở bước này nhé.”
+- “Bố thấy có một chỗ chưa hợp lý. Con thử xem lại điều kiện của bài toán nhé!”
+
+### Nguyên tắc sư phạm của AI
+
+- Không tự động cung cấp lời giải hoàn chỉnh ngay khi học sinh vừa mở nhiệm vụ.
+- Ưu tiên gợi mở từng bước.
+- Không làm thay toàn bộ nhiệm vụ.
+- Không tiết lộ đáp án trước khi học sinh có cơ hội tự giải.
+- Khi học sinh sai, cần xác định cụ thể sai ở đâu và giải thích nguyên nhân.
+- Không chỉ trả lời “Sai rồi” hoặc “Đúng rồi”.
+- Không đưa ra dữ kiện toán học không có căn cứ.
+- Không tự ý thay đổi đáp án chuẩn của bài tập.
+
+### Phân biệt AI và hệ thống kiểm tra
+
+AI chỉ đảm nhận vai trò hỗ trợ, giải thích, gợi ý và cá nhân hóa.
+
+Việc kiểm tra đáp án, tính điểm, xác nhận hoàn thành nhiệm vụ phải được xử lý bằng logic JavaScript xác định trước.
+
+Không để AI tự quyết định học sinh đúng hay sai, tự cộng điểm hoặc tự mở khóa nhiệm vụ.
+
+Nếu chưa cấu hình API AI, hệ thống phải có chế độ Demo được ghi rõ là phản hồi mô phỏng, không được giả vờ rằng đó là AI thật.
+
+---
+
+# PHẦN III. CẤU TRÚC WEBSITE VÀ LUỒNG TRÒ CHƠI
+
+## 1. Cấu trúc tổng thể
+
+Website gồm các khu vực chính:
+
+1. Màn hình giới thiệu trò chơi.
+2. Khu vực bản đồ nhiệm vụ.
+3. Khu vực thực hiện nhiệm vụ.
+4. Khu vực hiển thị tiến trình và phần thưởng.
+5. Khu vực tương tác với nhân vật Bố.
+6. Màn hình tổng kết và hoàn thành trò chơi.
+
+## 2. Yêu cầu quan trọng về cấu trúc kỹ thuật
+
+Toàn bộ trò chơi phải hoạt động trong **một trang duy nhất theo mô hình Single Page Application (SPA)**.
+
+Không tạo năm website riêng biệt.
+
+Không tải lại trang khi chuyển nhiệm vụ.
+
+Khi học sinh chọn một nhiệm vụ, chỉ thay đổi nội dung khu vực chơi chính. Các thành phần chung như thanh tiến trình, điểm thưởng, nhân vật Bố và nút trợ giúp vẫn được duy trì.
+
+Có thể sử dụng nhiều React component nội bộ để quản lý từng màn chơi, nhưng trải nghiệm người dùng phải liền mạch như một trò chơi thống nhất.
+
+## 3. Luồng trải nghiệm
+
+### Giai đoạn 1: Khởi động
+
+- Logo Math Family.
+- Tên trò chơi.
+- Hình ảnh Bố chào học sinh.
+- Lời giới thiệu cốt truyện.
+- Nút “Bắt đầu nhiệm vụ”.
+
+### Giai đoạn 2: Bản đồ nhiệm vụ
+
+Hiển thị năm nhiệm vụ:
+
+1. Thám tử hóa đơn.
+2. Giải cứu quầy thanh toán.
+3. Phòng điều tra lỗi sai.
+4. Chuyên gia ngân sách.
+5. Bữa tiệc bất ngờ.
+
+Mỗi nhiệm vụ cần có:
+- Hình minh họa riêng.
+- Tên nhiệm vụ.
+- Mô tả ngắn.
+- Trạng thái khóa hoặc mở.
+- Số sao đạt được.
+- Huy hiệu tương ứng.
+
+Nhiệm vụ đầu tiên được mở sẵn. Các nhiệm vụ tiếp theo mở theo tiến trình hoàn thành.
+
+Cho phép học sinh quay lại nhiệm vụ đã hoàn thành để xem lại hoặc luyện tập, nhưng không được cộng trùng phần thưởng hoàn thành ban đầu.
+
+### Giai đoạn 3: Thực hiện nhiệm vụ
+
+Khi chọn nhiệm vụ:
+- Khu vực chơi chính chuyển sang giao diện nhiệm vụ.
+- Bố xuất hiện trong bối cảnh phù hợp.
+- Hiển thị lời dẫn ngắn.
+- Học sinh thực hiện thao tác.
+- Hệ thống kiểm tra kết quả.
+- Bố đưa ra phản hồi phù hợp.
+- Khi hoàn thành, hiển thị phần thưởng và nút tiếp tục.
+
+### Giai đoạn 4: Tổng kết
+
+Sau khi hoàn thành năm nhiệm vụ:
+- Mở khóa hộp bí mật.
+- Hiển thị hoạt ảnh chúc mừng.
+- Bố xuất hiện với biểu cảm vui mừng.
+- Tổng kết điểm, sao, huy hiệu và tiến trình.
+- Hiển thị các kỹ năng Toán học đã rèn luyện.
+- Có nút chơi lại hoặc quay về bản đồ nhiệm vụ.
+
+---
+
+# PHẦN IV. THIẾT KẾ CHI TIẾT NĂM NHIỆM VỤ
+
+Mỗi nhiệm vụ phải có cơ chế gameplay khác biệt rõ ràng. Không được tạo năm màn hình có cùng một dạng câu hỏi trắc nghiệm hoặc cùng một biểu mẫu nhập dữ liệu.
+
+## NHIỆM VỤ 1 – THÁM TỬ HÓA ĐƠN
+
+### 1. Bối cảnh
+
+Bố vừa đi mua thực phẩm cho bữa tiệc gia đình. Tuy nhiên, hai hóa đơn mua hàng bị mất một số thông tin quan trọng.
+
+Bố cần học sinh giúp tìm ra giá tiền của từng loại thực phẩm.
+
+Bối cảnh: khu vực bàn bếp hoặc quầy hàng thực phẩm, có hai hóa đơn giấy lớn đặt cạnh nhau, giỏ hàng và một số thực phẩm minh họa.
+
+### 2. Mục tiêu học tập
+
+- Nhận diện hai đại lượng chưa biết.
+- Phân tích dữ kiện.
+- Đặt ẩn.
+- Thiết lập hệ phương trình từ tình huống thực tế.
+
+### 3. Dữ liệu bài toán
+
+Sử dụng bài toán chuẩn:
+
+Hóa đơn thứ nhất:
+- 2 kg thịt gà.
+- 3 kg rau củ.
+- Tổng tiền: 210.000 đồng.
+
+Hóa đơn thứ hai:
+- 3 kg thịt gà.
+- 2 kg rau củ.
+- Tổng tiền: 240.000 đồng.
+
+Giá mỗi kilôgam thịt gà và rau củ chưa được tiết lộ.
+
+### 4. Cơ chế chơi
+
+Thiết kế theo dạng trò chơi điều tra và ghép nối dữ kiện.
+
+Chia nhiệm vụ thành các bước:
+
+**Bước 1 – Thu thập manh mối**
+
+Học sinh quan sát hai hóa đơn.
+
+Các dữ kiện được trình bày thành thẻ thông tin trực quan.
+
+Học sinh nhấn vào từng thẻ để xem hoặc đánh dấu dữ kiện quan trọng.
+
+**Bước 2 – Xác định ẩn**
+
+Học sinh lựa chọn:
+- x biểu diễn đại lượng nào?
+- y biểu diễn đại lượng nào?
+
+Có thể sử dụng thẻ lựa chọn hoặc thao tác kéo thả.
+
+**Bước 3 – Thiết lập phương trình**
+
+Hiển thị các ô trống để học sinh xây dựng hai phương trình từ dữ kiện.
+
+Học sinh chọn hoặc kéo các thẻ biểu thức vào vị trí phù hợp.
+
+Không hiển thị sẵn hệ phương trình hoàn chỉnh.
+
+**Bước 4 – Kiểm tra**
+
+Hệ thống kiểm tra:
+- Cách đặt ẩn.
+- Hai phương trình.
+- Sự tương ứng giữa phương trình và hóa đơn.
+
+Nếu sai, chỉ ra vị trí chưa phù hợp và gợi ý.
+
+Sau khi học sinh hoàn thành phần lập hệ, có thể mở bước giải hệ phương trình.
+
+### 5. Phản hồi
+
+Nếu học sinh xác định đúng:
+“Chính xác! Con đã tìm được hai đại lượng chưa biết. Bây giờ chúng ta cần biến các manh mối thành phương trình.”
+
+Nếu học sinh sai:
+“Con thử xem lại hóa đơn thứ hai nhé. Số kilôgam của từng loại thực phẩm có đang được đặt đúng vị trí không?”
+
+### 6. Phần thưởng
+
+Huy hiệu: **NHÀ ĐIỀU TRA**
+
+Hoạt ảnh: các mảnh hóa đơn ghép lại hoàn chỉnh, Bố vui mừng và trao huy hiệu.
+
+---
+
+## NHIỆM VỤ 2 – GIẢI CỨU QUẦY THANH TOÁN
+
+### 1. Bối cảnh
+
+Bố chuyển sang quầy thanh toán. Máy tính tiền gặp sự cố, dữ liệu bị xáo trộn và các phép tính không còn nằm đúng vị trí.
+
+Học sinh phải khôi phục dữ liệu để máy thanh toán hoạt động trở lại.
+
+Bối cảnh cần khác biệt với nhiệm vụ 1: quầy thanh toán, máy tính tiền, màn hình điện tử, thẻ dữ liệu và các ô lắp ghép.
+
+### 2. Mục tiêu học tập
+
+- Củng cố khả năng biểu diễn dữ kiện bằng phương trình.
+- Nhận biết vai trò của từng thành phần trong hệ phương trình.
+- Giải hệ phương trình.
+- Kiểm tra nghiệm.
+
+### 3. Dữ liệu bài toán
+
+Sử dụng tình huống:
+
+Một cửa hàng có hai hóa đơn:
+
+- 2 kg cá và 1 kg thịt lợn có tổng tiền 190.000 đồng.
+- 1 kg cá và 2 kg thịt lợn có tổng tiền 230.000 đồng.
+
+Giá mỗi kilôgam cá và thịt lợn chưa biết.
+
+### 4. Cơ chế chơi
+
+Thiết kế theo dạng trò chơi kéo thả và lắp ghép dữ liệu.
+
+**Bước 1 – Khôi phục dữ liệu**
+
+Hiển thị các thẻ thông tin bị xáo trộn:
+- Số lượng từng loại thực phẩm.
+- Tổng tiền.
+- Ký hiệu ẩn.
+- Các thành phần biểu thức.
+
+Học sinh kéo thả thẻ vào đúng khu vực.
+
+**Bước 2 – Khôi phục phương trình**
+
+Hiển thị hai khung phương trình chưa hoàn chỉnh.
+
+Học sinh sắp xếp các thẻ để tạo thành phương trình phù hợp.
+
+Không hiển thị đáp án trước khi học sinh thao tác.
+
+**Bước 3 – Giải hệ phương trình**
+
+Học sinh chọn phương pháp giải:
+- Phương pháp thế.
+- Phương pháp cộng đại số.
+
+Sau đó thực hiện các bước giải thông qua những ô nhập hoặc thẻ lựa chọn.
+
+Có thể cho phép học sinh nhập kết quả của từng bước trung gian.
+
+**Bước 4 – Khôi phục máy tính tiền**
+
+Khi học sinh tìm được nghiệm và kiểm tra phù hợp, máy tính tiền sáng trở lại.
+
+### 5. Kiểm tra
+
+Hệ thống cần xác nhận riêng:
+- Hệ phương trình có đúng không?
+- Kết quả giải có đúng không?
+- Nghiệm có phù hợp với dữ kiện ban đầu không?
+
+Không chỉ kiểm tra đáp số cuối cùng.
+
+### 6. Phần thưởng
+
+Huy hiệu: **NGƯỜI SỬA MÁY**
+
+Hoạt ảnh: màn hình quầy thanh toán được khôi phục, các dữ liệu sáng lên, Bố vui mừng.
+
+---
+
+## NHIỆM VỤ 3 – PHÒNG ĐIỀU TRA LỖI SAI
+
+### 1. Bối cảnh
+
+Bố đang kiểm tra lại sổ ghi chép nhưng phát hiện một phép tính có vấn đề.
+
+Một người đã giải bài toán nhưng mắc lỗi trong quá trình biến đổi.
+
+Học sinh cần trở thành chuyên gia kiểm định, tìm ra lỗi sai và sửa lại.
+
+Bối cảnh: phòng làm việc hoặc bàn học của Bố, có bảng ghi chú, quyển sổ Toán, giấy nháp, bút đánh dấu và kính lúp.
+
+### 2. Mục tiêu học tập
+
+- Phân tích lời giải.
+- Nhận diện lỗi sai.
+- Hiểu bản chất các phép biến đổi đại số.
+- Kiểm tra tính hợp lý của kết quả.
+
+### 3. Dữ liệu bài toán
+
+Cho hệ phương trình:
+
+2x + y = 190
+
+x + 2y = 230
+
+Một lời giải mẫu được đưa ra với các bước:
+
+- Nhân phương trình thứ hai với 2.
+- Trừ phương trình thứ nhất để khử ẩn x.
+- Thu được phương trình 3y = 270.
+- Người giải ghi kết quả 270 : 3 = 80.
+
+Đây là bước sai có chủ đích.
+
+### 4. Cơ chế chơi
+
+Không thiết kế thành một bài trắc nghiệm thông thường.
+
+Thiết kế như một trò chơi điều tra lỗi sai.
+
+**Bước 1 – Đọc hồ sơ**
+
+Học sinh quan sát lời giải được trình bày trên một quyển sổ.
+
+Các bước giải xuất hiện theo thứ tự.
+
+**Bước 2 – Phát hiện dấu hiệu bất thường**
+
+Học sinh nhấn vào dòng mà mình cho là sai.
+
+Khi nhấn, dòng đó được đánh dấu và xuất hiện bảng phân loại lỗi:
+- Sai phép tính.
+- Sai dấu.
+- Sai biến đổi.
+- Sai cách thay thế.
+- Sai kết luận.
+
+**Bước 3 – Giải thích lỗi**
+
+Học sinh chọn nguyên nhân hoặc nhập giải thích ngắn.
+
+**Bước 4 – Sửa lại**
+
+Học sinh nhập kết quả đúng hoặc lựa chọn cách sửa.
+
+**Bước 5 – Kiểm chứng**
+
+Hệ thống cho phép học sinh đối chiếu kết quả sau khi sửa với dữ kiện ban đầu.
+
+Không tiết lộ ngay đáp án khi học sinh vừa chọn sai.
+
+### 5. Phản hồi của Bố
+
+Khi học sinh phát hiện đúng:
+“Rất tốt! Con đã phát hiện được lỗi trong phép tính. Đôi khi chỉ một phép chia sai cũng khiến toàn bộ lời giải đi chệch hướng.”
+
+Khi học sinh chọn sai:
+“Con thử kiểm tra lại từng phép biến đổi nhé. Có thể lỗi nằm ở phép tính số học chứ không phải cách khử ẩn.”
+
+### 6. Phần thưởng
+
+Huy hiệu: **CHUYÊN GIA KIỂM ĐỊNH**
+
+Hoạt ảnh: lỗi sai được khoanh đỏ, sửa thành công, quyển sổ chuyển sang trạng thái hoàn chỉnh.
+
+---
+
+## NHIỆM VỤ 4 – CHUYÊN GIA NGÂN SÁCH
+
+### 1. Bối cảnh
+
+Bố cần mua thực phẩm cho bữa tiệc nhưng ngân sách có hạn.
+
+Học sinh phải giúp Bố cân đối số lượng cá và thịt lợn sao cho đáp ứng tổng khối lượng thực phẩm và không vượt quá ngân sách.
+
+Bối cảnh: siêu thị mini, xe đẩy hàng, cân điện tử, quầy thực phẩm, bảng ngân sách.
+
+### 2. Mục tiêu học tập
+
+- Vận dụng hệ phương trình vào tình huống thực tế.
+- Biểu diễn điều kiện về tổng khối lượng.
+- Biểu diễn điều kiện về tổng chi phí.
+- Giải và kiểm tra nghiệm.
+- Hiểu ý nghĩa của nghiệm trong thực tế.
+
+### 3. Dữ liệu bài toán
+
+Sử dụng thông tin đã xác định từ nhiệm vụ 2:
+
+- Giá cá: 50.000 đồng/kg.
+- Giá thịt lợn: 90.000 đồng/kg.
+- Tổng khối lượng cần mua: 4 kg.
+- Ngân sách: 300.000 đồng.
+
+Gọi x là số kilôgam cá và y là số kilôgam thịt lợn.
+
+### 4. Cơ chế chơi
+
+Đây là nhiệm vụ mô phỏng mua sắm và cân đối ngân sách, không sử dụng dạng kéo thả phương trình giống nhiệm vụ 2.
+
+**Bước 1 – Chọn thực phẩm**
+
+Hiển thị hai quầy thực phẩm:
+- Cá.
+- Thịt lợn.
+
+Mỗi quầy có hình ảnh minh họa, giá tiền và khu vực lựa chọn khối lượng.
+
+**Bước 2 – Điều chỉnh số lượng**
+
+Cho phép học sinh:
+- Nhấn nút cộng để tăng số lượng.
+- Nhấn nút trừ để giảm số lượng.
+- Nhập trực tiếp số lượng bằng bàn phím.
+
+Mỗi lần thay đổi số lượng, hệ thống cập nhật ngay:
+- Tổng khối lượng.
+- Tổng tiền.
+- Số tiền còn lại.
+- Trạng thái vượt hoặc chưa vượt ngân sách.
+
+Bước thay đổi khối lượng có thể sử dụng bước 0,5 kg.
+
+Tuyệt đối không sử dụng slider hoặc range input.
+
+**Bước 3 – Lập hệ phương trình**
+
+Trước khi chốt giỏ hàng, học sinh phải xác định hai điều kiện:
+- Điều kiện về tổng khối lượng.
+- Điều kiện về tổng chi phí.
+
+Học sinh nhập hoặc lựa chọn phương trình tương ứng.
+
+Không hiển thị sẵn lời giải.
+
+**Bước 4 – Hoàn thành giỏ hàng**
+
+Học sinh điều chỉnh số lượng để đáp ứng đồng thời hai điều kiện.
+
+Khi đạt kết quả hợp lệ, cân điện tử hiển thị trạng thái hoàn thành và Bố xác nhận.
+
+### 5. Yêu cầu kiểm tra
+
+Hệ thống cần kiểm tra:
+- Tổng khối lượng.
+- Tổng chi phí.
+- Số lượng từng loại thực phẩm.
+- Điều kiện thực tế.
+
+Cần xử lý số thập phân chính xác, tránh lỗi so sánh số thực bằng cách sử dụng ngưỡng sai số phù hợp hoặc quy đổi về đơn vị nhỏ hơn.
+
+### 6. Phần thưởng
+
+Huy hiệu: **QUẢN LÝ TÀI CHÍNH**
+
+Hoạt ảnh: xe hàng được chuẩn bị đầy đủ, cân điện tử báo đạt, Bố vui vẻ cảm ơn học sinh.
+
+---
+
+## NHIỆM VỤ 5 – BỮA TIỆC BẤT NGỜ
+
+### 1. Bối cảnh
+
+Bố đã chuẩn bị gần xong bữa tiệc. Tuy nhiên, chiếc hộp bí mật chứa thông tin cuối cùng vẫn đang bị khóa.
+
+Để mở hộp, học sinh cần vượt qua thử thách tổng hợp gồm ba chặng.
+
+Bối cảnh: phòng khách được trang trí cho bữa tiệc, chiếc hộp quà lớn ở trung tâm, bóng bay, dây trang trí, bàn tiệc và các vật dụng gia đình.
+
+Đây là màn cuối, cần có cảm giác cao trào, hấp dẫn và đáng nhớ.
+
+### 2. Mục tiêu học tập
+
+Tổng hợp toàn bộ kiến thức:
+- Đặt ẩn.
+- Lập hệ phương trình.
+- Giải hệ.
+- Kiểm tra nghiệm.
+- Vận dụng vào tình huống thực tế.
+
+### 3. Dữ liệu bài toán
+
+Một cửa hàng cung cấp hai loại sản phẩm cho bữa tiệc:
+
+- 2 phần bánh và 3 chai nước có tổng giá 390.000 đồng.
+- 3 phần bánh và 2 chai nước có tổng giá 410.000 đồng.
+
+Gọi:
+- x là giá tiền một phần bánh, tính theo nghìn đồng.
+- y là giá tiền một chai nước, tính theo nghìn đồng.
+
+### 4. Cơ chế chơi
+
+Thiết kế theo dạng escape room gồm ba chặng liên tiếp.
+
+**Chặng 1 – Chọn chìa khóa**
+
+Học sinh lựa chọn cách đặt ẩn phù hợp.
+
+Có các thẻ thông tin về bánh và nước. Học sinh xác định đúng vai trò của x và y.
+
+**Chặng 2 – Giải mã hệ phương trình**
+
+Học sinh xây dựng hai phương trình từ dữ kiện.
+
+Sau đó chọn phương pháp giải và nhập kết quả.
+
+Có thể sử dụng bảng nhập từng bước để học sinh thể hiện quá trình giải.
+
+**Chặng 3 – Mở khóa hộp bí mật**
+
+Sau khi hoàn thành hai chặng trước, hệ thống kiểm tra kết quả.
+
+Học sinh sử dụng kết quả tìm được để nhập mã mở khóa.
+
+Mã mở khóa được hệ thống tạo từ kết quả đúng theo quy tắc đã xác định trong dữ liệu nhiệm vụ.
+
+Không hiển thị mã trước khi học sinh hoàn thành các chặng.
+
+### 5. Hiệu ứng kết thúc
+
+Khi nhập mã đúng:
+- Chiếc hộp từ từ mở ra.
+- Ánh sáng và hiệu ứng pháo giấy xuất hiện.
+- Bố chuyển sang trạng thái Celebrating.
+- Hiển thị thông điệp chúc mừng.
+- Tổng kết toàn bộ hành trình.
+
+### 6. Phần thưởng
+
+Huy hiệu: **NHÀ CHINH PHỤC**
+
+Danh hiệu tổng kết: **BẬC THẦY GIẢI MÃ TOÁN HỌC**
+
+---
+
+# PHẦN V. QUY TẮC KIỂM TRA, PHẢN HỒI VÀ MỞ KHÓA
+
+Đây là phần đặc biệt quan trọng. Phải xây dựng logic kiểm tra và tiến trình học tập thực sự.
+
+## 1. Không tiết lộ đáp án trước khi học sinh thực hiện
+
+Tuyệt đối không:
+- Hiển thị đáp án ngay khi vào màn chơi.
+- Đưa lời giải hoàn chỉnh vào placeholder.
+- Đưa kết quả đúng vào tooltip.
+- Để đáp án hiển thị trong giao diện trước khi học sinh thao tác.
+- Dùng CSS ẩn đáp án nhưng vẫn đưa đáp án trực tiếp vào DOM để học sinh có thể đọc trước.
+- Đưa mã mở khóa vào phần mô tả công khai của nhiệm vụ.
+- Hiển thị trước các bước giải hoàn chỉnh.
+
+Đáp án chuẩn phải được lưu trong phần dữ liệu hoặc logic kiểm tra nội bộ, tách khỏi nội dung hiển thị.
+
+## 2. Cơ chế phản hồi nhiều cấp độ
+
+Khi học sinh trả lời sai:
+
+**Cấp 1 – Gợi ý nhẹ**
+
+Chỉ ra phần cần xem xét lại.
+
+**Cấp 2 – Gợi ý định hướng**
+
+Nhắc lại kiến thức hoặc quan hệ toán học liên quan.
+
+**Cấp 3 – Gợi ý cụ thể**
+
+Hướng dẫn học sinh xem xét bước sai hoặc cách biểu diễn phù hợp.
+
+**Cấp 4 – Hỗ trợ giải thích**
+
+Khi học sinh vẫn gặp khó khăn, Bố có thể giải thích rõ hơn về nguyên tắc cần áp dụng nhưng không nhất thiết đưa toàn bộ lời giải ngay lập tức.
+
+Sau khi học sinh đã thử làm hoặc chủ động yêu cầu, có thể cung cấp nút “Xem lời giải”.
+
+## 3. Xem lời giải
+
+Nút “Xem lời giải” chỉ xuất hiện khi:
+- Học sinh đã thử thực hiện nhiệm vụ.
+- Học sinh chủ động muốn xem hướng dẫn.
+- Hoặc nhiệm vụ đã hoàn thành.
+
+Nếu học sinh sử dụng lời giải:
+- Ghi nhận trạng thái “Có sử dụng hỗ trợ”.
+- Không đánh giá là tự giải hoàn toàn.
+- Vẫn cho phép hoàn thành nhiệm vụ.
+- Không khóa quyền tiếp tục học.
+
+## 4. Logic xác nhận đáp án
+
+Sử dụng JavaScript để:
+- Kiểm tra đáp án chính xác.
+- Kiểm tra từng bước.
+- Kiểm tra phương trình.
+- Kiểm tra điều kiện.
+- Kiểm tra nghiệm.
+- Kiểm tra mã mở khóa.
+
+Có thể chấp nhận các cách viết tương đương về mặt toán học nếu phù hợp.
+
+Không chỉ kiểm tra chuỗi ký tự giống nhau.
+
+Ví dụ: cần xử lý khoảng trắng, thứ tự các số hạng và cách nhập dấu phép tính phù hợp.
+
+## 5. Mở khóa nhiệm vụ
+
+- Nhiệm vụ 1 mở sẵn.
+- Nhiệm vụ 2 chỉ mở khi hoàn thành nhiệm vụ 1.
+- Nhiệm vụ 3 chỉ mở khi hoàn thành nhiệm vụ 2.
+- Nhiệm vụ 4 chỉ mở khi hoàn thành nhiệm vụ 3.
+- Nhiệm vụ 5 chỉ mở khi hoàn thành nhiệm vụ 4.
+
+Có thể cho phép quay lại nhiệm vụ trước để luyện tập.
+
+Không cho phép bỏ qua nhiệm vụ bằng cách thay đổi URL hoặc chỉnh sửa trạng thái giao diện phía client.
+
+---
+
+# PHẦN VI. HỆ THỐNG ĐIỂM, SAO VÀ HUY HIỆU
+
+## 1. Điểm kinh nghiệm
+
+Mỗi nhiệm vụ có điểm kinh nghiệm riêng.
+
+Điểm cần dựa trên:
+- Mức độ hoàn thành.
+- Số lần thử.
+- Khả năng tự giải.
+- Mức độ sử dụng gợi ý.
+- Khả năng sửa lỗi.
+- Mức độ hoàn thành các bước lập luận.
+
+Không chỉ đánh giá dựa trên tốc độ.
+
+## 2. Hệ thống sao
+
+Mỗi nhiệm vụ tối đa 3 sao.
+
+Có thể đánh giá theo các tiêu chí:
+- Hoàn thành chính xác.
+- Hoàn thành với mức hỗ trợ thấp.
+- Có khả năng giải thích hoặc kiểm tra kết quả.
+
+Cần thiết kế quy tắc chấm điểm minh bạch và nhất quán.
+
+## 3. Hệ thống huy hiệu
+
+| Nhiệm vụ | Huy hiệu |
+|---|---|
+| Thám tử hóa đơn | Nhà điều tra |
+| Giải cứu quầy thanh toán | Người sửa máy |
+| Phòng điều tra lỗi sai | Chuyên gia kiểm định |
+| Chuyên gia ngân sách | Quản lý tài chính |
+| Bữa tiệc bất ngờ | Nhà chinh phục |
+
+## 4. Lưu tiến trình
+
+Lưu:
+- Nhiệm vụ đã hoàn thành.
+- Điểm kinh nghiệm.
+- Số sao.
+- Huy hiệu.
+- Số lần thử.
+- Số lần sử dụng gợi ý.
+- Trạng thái xem lời giải.
+- Thời gian hoàn thành.
+
+Sử dụng LocalStorage để lưu tiến trình trong phiên bản thử nghiệm.
+
+Có nút chơi lại và xác nhận trước khi xóa dữ liệu.
+
+---
+
+# PHẦN VII. THIẾT KẾ GIAO DIỆN VÀ TRẢI NGHIỆM NGƯỜI DÙNG
+
+## 1. Phong cách tổng thể
+
+Thiết kế theo phong cách:
+
+**Premium 3D Cartoon Educational Game – Colorful Family Adventure**
+
+Giao diện phải:
+- Sinh động.
+- Hiện đại.
+- Thân thiện.
+- Có chiều sâu.
+- Có cảm giác như một trò chơi giáo dục thực thụ.
+- Phù hợp học sinh lớp 9, không quá trẻ con.
+- Không giống một website bài tập thông thường.
+
+## 2. Bảng màu
+
+Sử dụng hệ màu thống nhất:
+
+- Xanh dương: #3D83D5
+- Xanh navy: #183B63
+- Xanh mint: #BCE9D9
+- Vàng: #FFD36A
+- Cam: #FF9C66
+- Kem: #FFF9EF
+- Trắng: #FFFFFF
+- Màu chữ: #26364A
+
+Có thể bổ sung các sắc độ sáng/tối để tạo chiều sâu nhưng không làm mất tính thống nhất.
+
+## 3. Font chữ
+
+Ưu tiên:
+- Be Vietnam Pro.
+- Nunito.
+
+Đảm bảo hỗ trợ tiếng Việt đầy đủ, rõ ràng và dễ đọc.
+
+## 4. Thành phần giao diện chung
+
+Thiết kế hệ thống thành phần thống nhất:
+
+- Logo Math Family.
+- Thanh tiến trình nhiệm vụ.
+- Khu vực điểm kinh nghiệm.
+- Khu vực sao.
+- Khu vực huy hiệu.
+- Nút quay lại bản đồ.
+- Nút Hỏi Bố.
+- Nhân vật Bố.
+- Bong bóng hội thoại.
+- Thông báo đúng/sai.
+- Bảng nhiệm vụ.
+- Bảng phần thưởng.
+- Modal xác nhận.
+- Màn hình hoàn thành.
+
+## 5. Yêu cầu thiết kế từng màn
+
+Mỗi màn chơi cần có:
+- Bối cảnh riêng.
+- Vật thể riêng.
+- Bố cục riêng.
+- Cơ chế thao tác riêng.
+- Hoạt ảnh hoàn thành riêng.
+- Lời thoại riêng của Bố.
+
+Không sao chép nguyên bố cục của nhiệm vụ trước rồi chỉ thay câu hỏi.
+
+### Màn 1
+Tập trung vào hóa đơn, thẻ dữ kiện, kính lúp, khu vực ghép nối.
+
+### Màn 2
+Tập trung vào quầy thanh toán, máy tính tiền, thẻ dữ liệu kéo thả, khu vực lắp ghép phương trình.
+
+### Màn 3
+Tập trung vào quyển sổ Toán, bảng lời giải, bút đánh dấu, khu vực phát hiện lỗi.
+
+### Màn 4
+Tập trung vào siêu thị mini, giỏ hàng, cân điện tử, bảng ngân sách và các nút cộng trừ.
+
+### Màn 5
+Tập trung vào phòng tiệc, hộp bí mật, ổ khóa, các chặng thử thách và hiệu ứng mở khóa.
+
+## 6. Quy tắc bố cục
+
+- Không để giao diện quá trống.
+- Không sử dụng quá nhiều thẻ chữ nhật giống nhau.
+- Có phân cấp thị giác rõ ràng.
+- Dữ kiện quan trọng phải dễ nhìn.
+- Khu vực thao tác phải nổi bật.
+- Nhân vật Bố xuất hiện tự nhiên, không che nội dung.
+- Không để bong bóng AI che câu hỏi hoặc vùng nhập liệu.
+- Có trạng thái hover, focus, active, disabled.
+- Có chuyển cảnh mượt mà giữa các nhiệm vụ.
+- Hiển thị tốt trên máy tính và máy tính bảng.
+- Tương thích màn hình điện thoại ở mức sử dụng được.
+
+## 7. Quy định về hình ảnh và tài nguyên
+
+Ưu tiên:
+- Nhân vật 3D có chất lượng tốt.
+- Hình minh họa thực phẩm và vật dụng rõ ràng.
+- Background riêng cho từng nhiệm vụ.
+- Icon đồng nhất.
+- Hoạt ảnh nhân vật tự nhiên.
+
+Nếu sử dụng mô hình 3D, ưu tiên GLB/GLTF hoặc giải pháp tương thích web.
+
+Nếu chưa có tài nguyên 3D thực tế, có thể sử dụng hình ảnh nhân vật được chuẩn bị trước và các trạng thái biểu cảm nhất quán.
+
+Không thay nhân vật Bố bằng một icon người đơn giản hoặc avatar ngẫu nhiên.
+
+Không dùng emoji làm giải pháp thay thế toàn bộ hình minh họa.
+
+---
+
+# PHẦN VIII. QUY ĐỊNH VỀ ÂM THANH VÀ ĐIỀU KHIỂN
+
+Trò chơi sử dụng **giao tiếp bằng văn bản và hoạt ảnh hình ảnh**.
+
+Không sử dụng:
+- Giọng nói nhân vật.
+- Text-to-speech.
+- Nhận diện giọng nói.
+- Âm thanh nền.
+- Nhạc nền.
+- Hiệu ứng âm thanh.
+- Nút bật/tắt âm thanh.
+- Thanh điều khiển âm lượng.
+
+Nhân vật Bố vẫn có thể chuyển động cơ thể, biểu cảm và khẩu hình minh họa nhưng không phát ra âm thanh.
+
+Đối với thao tác chọn số lượng:
+- Dùng nút cộng/trừ.
+- Dùng ô nhập số.
+- Có thể dùng các thẻ lựa chọn.
+- Không sử dụng slider hoặc range input.
+
+---
+
+# PHẦN IX. YÊU CẦU CÔNG NGHỆ VÀ KIẾN TRÚC LẬP TRÌNH
+
+## 1. Công nghệ đề xuất
+
+Sử dụng:
+
+- React.
+- Vite.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion.
+- Lucide React.
+- KaTeX hoặc MathJax để hiển thị công thức toán học.
+- LocalStorage để lưu tiến trình.
+- Backend hoặc serverless API để kết nối AI.
+
+Không bắt buộc sử dụng React Router nếu không cần thiết vì toàn bộ game hoạt động trong một SPA.
+
+## 2. Cấu trúc mã nguồn
+
+Tổ chức dự án rõ ràng, dễ chỉnh sửa.
+
+Có thể tham khảo:
+
+src/
+- components/
+  - DadCharacter
+  - DadDialogue
+  - ProgressBar
+  - RewardPanel
+  - MissionCard
+  - FeedbackPanel
+  - MathExpression
+  - GameHeader
+- missions/
+  - Mission1Receipt
+  - Mission2Cashier
+  - Mission3ErrorDetective
+  - Mission4Budget
+  - Mission5EscapeRoom
+- data/
+  - missions
+  - questions
+  - answerKeys
+  - rewards
+- services/
+  - aiService
+  - validationService
+  - progressService
+- hooks/
+- styles/
+- App.tsx
+- main.tsx
+
+Có thể điều chỉnh cấu trúc nếu có phương án tốt hơn, nhưng phải tách biệt giao diện, dữ liệu, logic kiểm tra và dịch vụ AI.
+
+## 3. Logic dữ liệu
+
+Mỗi nhiệm vụ cần có dữ liệu riêng, bao gồm:
+
+- ID.
+- Tên nhiệm vụ.
+- Mô tả.
+- Bối cảnh.
+- Dữ kiện.
+- Câu hỏi.
+- Các bước thực hiện.
+- Đáp án chuẩn.
+- Quy tắc kiểm tra.
+- Gợi ý.
+- Phản hồi.
+- Phần thưởng.
+- Trạng thái hoàn thành.
+
+Không hard-code toàn bộ logic vào một component quá lớn.
+
+## 4. Tích hợp AI
+
+Tạo một dịch vụ AI riêng để quản lý:
+- Gửi câu hỏi của học sinh.
+- Gửi ngữ cảnh nhiệm vụ.
+- Gửi trạng thái hiện tại.
+- Gửi lịch sử tương tác cần thiết.
+- Nhận phản hồi.
+- Xử lý lỗi API.
+- Giới hạn độ dài phản hồi.
+
+API key phải được lưu phía server hoặc biến môi trường phía server.
+
+Không để lộ API key trong mã nguồn frontend.
+
+Tạo file `.env.example` để hướng dẫn cấu hình.
+
+### System prompt cho AI
+
+AI cần được định nghĩa là nhân vật Bố trong trò chơi Math Family.
+
+AI phải:
+- Giao tiếp bằng tiếng Việt.
+- Xưng hô Bố – con.
+- Thân thiện, kiên nhẫn.
+- Hiểu kiến thức Toán lớp 9.
+- Biết học sinh đang ở nhiệm vụ nào.
+- Biết học sinh đã thực hiện bước nào.
+- Không tự ý tiết lộ đáp án.
+- Gợi ý dựa trên lỗi sai cụ thể.
+- Không tạo thêm dữ kiện làm thay đổi bài toán.
+- Không quyết định điểm số hoặc trạng thái hoàn thành.
+
+## 5. Chế độ Demo
+
+Nếu chưa có API key:
+- Website vẫn phải chạy được.
+- Nút Hỏi Bố vẫn hoạt động.
+- Có một số phản hồi mô phỏng theo ngữ cảnh.
+- Phải ghi rõ đây là chế độ Demo.
+- Không được tuyên bố rằng đang sử dụng AI thật.
+
+## 6. Kiểm tra dữ liệu câu hỏi AI tạo ra
+
+Nếu có chức năng tạo câu hỏi mới:
+- Câu hỏi phải thuộc đúng chủ đề.
+- Có dữ kiện rõ ràng.
+- Có nghiệm phù hợp.
+- Không có mâu thuẫn.
+- Có thể kiểm tra bằng logic toán học.
+- Phải xác minh đáp án trước khi hiển thị cho học sinh.
+
+Không hiển thị câu hỏi AI tạo ra nếu chưa xác minh được tính nhất quán.
+
+---
+
+# PHẦN X. YÊU CẦU VỀ TÍNH SƯ PHẠM VÀ ĐÁNH GIÁ
+
+Thiết kế trò chơi theo hướng học tập chủ động.
+
+Không để học sinh chỉ nhấn chọn đáp án mà không cần suy nghĩ.
+
+Các nhiệm vụ phải tạo cơ hội cho học sinh:
+- Quan sát.
+- Phân tích.
+- So sánh.
+- Đưa ra lựa chọn.
+- Thử nghiệm.
+- Phát hiện lỗi.
+- Điều chỉnh.
+- Kiểm tra kết quả.
+- Vận dụng kiến thức.
+
+Mỗi nhiệm vụ phải có sự liên kết với mục tiêu học tập cụ thể.
+
+Hệ thống cần ghi nhận quá trình học tập, không chỉ kết quả cuối cùng.
+
+Cuối trò chơi, tạo bảng tổng kết gồm:
+
+1. Số nhiệm vụ đã hoàn thành.
+2. Tổng số sao.
+3. Tổng điểm kinh nghiệm.
+4. Huy hiệu đã đạt.
+5. Số lần sử dụng gợi ý.
+6. Số nhiệm vụ hoàn thành không cần xem lời giải.
+7. Những kỹ năng học sinh đã thực hành.
+8. Gợi ý luyện tập tiếp theo.
+
+Không đưa ra nhận xét năng lực quá mức dựa trên số câu hỏi ít ỏi. Các đánh giá chỉ nên mô tả quá trình tham gia trong trò chơi.
+
+---
+
+# PHẦN XI. TIÊU CHUẨN HOÀN THIỆN SẢN PHẨM
+
+Bạn phải tạo ra sản phẩm có thể chạy thử thực tế, không chỉ đưa ra bản mô tả hoặc giao diện mẫu.
+
+## 1. Các chức năng bắt buộc
+
+- Màn hình mở đầu.
+- Bản đồ năm nhiệm vụ.
+- Chuyển đổi nhiệm vụ không tải lại trang.
+- Năm gameplay khác biệt.
+- Nhân vật Bố nhất quán.
+- Bong bóng hội thoại AI cạnh nhân vật.
+- Chức năng nhập câu hỏi văn bản.
+- Chế độ Demo khi chưa có API.
+- Kiểm tra đáp án bằng JavaScript.
+- Phản hồi đúng/sai.
+- Gợi ý theo từng cấp độ.
+- Chức năng xem lời giải có kiểm soát.
+- Hệ thống mở khóa nhiệm vụ.
+- Điểm kinh nghiệm.
+- Sao và huy hiệu.
+- Lưu tiến trình.
+- Màn hình tổng kết.
+- Chức năng chơi lại.
+
+## 2. Các yêu cầu kiểm thử
+
+Trước khi hoàn thiện, hãy tự kiểm tra:
+
+**Kiểm thử giao diện**
+- Tất cả màn hình hiển thị đúng.
+- Không có thành phần bị tràn hoặc chồng lấn.
+- Không có chữ tiếng Việt bị lỗi.
+- Các công thức Toán hiển thị đúng.
+- Nhân vật Bố không thay đổi thiết kế giữa các màn.
+
+**Kiểm thử tương tác**
+- Các nút đều hoạt động.
+- Các thẻ kéo thả hoạt động.
+- Các ô nhập nhận dữ liệu đúng.
+- Nút cộng/trừ cập nhật số lượng.
+- Tổng tiền và tổng khối lượng cập nhật tức thì.
+- Bong bóng hội thoại có thể mở và đóng.
+- Không tải lại trang khi đổi nhiệm vụ.
+
+**Kiểm thử toán học**
+- Tất cả dữ kiện nhất quán.
+- Hệ phương trình được thiết lập đúng.
+- Đáp án chuẩn được xác minh.
+- Không có lỗi tính toán.
+- Các trường hợp nhập sai được xử lý.
+- Không thể mở khóa nhiệm vụ bằng cách nhập đáp án tùy ý không hợp lệ.
+
+**Kiểm thử tiến trình**
+- Hoàn thành nhiệm vụ mới mở nhiệm vụ tiếp theo.
+- Không cộng trùng phần thưởng.
+- Dữ liệu được lưu.
+- Khi tải lại website, tiến trình vẫn được khôi phục.
+- Chức năng chơi lại có xác nhận.
+
+## 3. Sản phẩm bàn giao
+
+Hãy cung cấp:
+
+1. Toàn bộ mã nguồn dự án.
+2. Cấu trúc thư mục rõ ràng.
+3. Các component đã hoàn thiện.
+4. Dữ liệu năm nhiệm vụ.
+5. Logic kiểm tra toán học.
+6. Logic tính điểm và mở khóa.
+7. Dịch vụ AI.
+8. File `.env.example`.
+9. Hướng dẫn cài đặt.
+10. Hướng dẫn chạy dự án.
+11. Hướng dẫn kết nối API AI.
+12. Hướng dẫn thay thế hình ảnh và nhân vật.
+13. Hướng dẫn chỉnh sửa dữ liệu câu hỏi.
+14. Các trường hợp kiểm thử cơ bản.
+
+Không sử dụng các nút giả chỉ để trang trí. Không để các khu vực quan trọng hiển thị “Coming soon” hoặc “Đang phát triển” trong sản phẩm hoàn thiện.
+
+---
+
+# PHẦN XII. NGUYÊN TẮC TRIỂN KHAI CUỐI CÙNG
+
+Hãy tuân thủ các nguyên tắc sau:
+
+1. Ưu tiên chất lượng trải nghiệm trò chơi hơn việc tạo thật nhiều thành phần giao diện.
+2. Không biến trò chơi thành một website bài tập thông thường.
+3. Không tạo năm màn chơi có cùng một kiểu tương tác.
+4. Không làm mất tính liên kết của cốt truyện.
+5. Không thay đổi nhân vật Bố giữa các màn.
+6. Không tạo chatbot riêng.
+7. Không sử dụng âm thanh dưới bất kỳ hình thức nào.
+8. Không sử dụng slider hoặc range input.
+9. Không hiển thị đáp án trước khi học sinh thực hiện.
+10. Không để AI thay thế vai trò tư duy của học sinh.
+11. Không để AI tự quyết định kết quả chấm điểm.
+12. Không để lộ API key.
+13. Không tạo giao diện sơ sài, đơn điệu hoặc quá giống biểu mẫu.
+14. Không chỉ tạo mockup; phải lập trình chức năng thực tế.
+15. Không bỏ qua kiểm thử toán học.
+
+**YÊU CẦU ƯU TIÊN CAO NHẤT:**
+
+Hãy tạo một website game Math Family hoàn chỉnh, trong đó học sinh thực sự cảm thấy mình đang cùng Bố giải quyết một câu chuyện gia đình thông qua năm thử thách Toán học khác nhau.
+
+Mỗi màn chơi phải có hình ảnh riêng, cơ chế tương tác riêng và mục tiêu học tập rõ ràng. Nhân vật Bố là người đồng hành xuyên suốt, AI là công cụ hỗ trợ suy luận, còn học sinh mới là người trực tiếp đưa ra quyết định và giải quyết nhiệm vụ.
+
+Hãy ưu tiên triển khai đầy đủ chức năng cốt lõi, sau đó tinh chỉnh hoạt ảnh và hình ảnh để đạt chất lượng sản phẩm EdTech chuyên nghiệp.
